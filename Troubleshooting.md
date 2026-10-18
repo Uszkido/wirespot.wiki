@@ -66,6 +66,29 @@ Confirm the Android peer has an allowed IP and shows a recent handshake.
 
 ## Build Issues
 
+### Linux build cannot find `libsecret-1`
+
+Install the desktop secure-storage dependency and rebuild:
+
+```bash
+sudo apt-get update
+sudo apt-get install -y libsecret-1-dev libgtk-3-dev clang cmake ninja-build pkg-config liblzma-dev
+```
+
+### iOS build or installation fails
+
+`flutter build ios --release --no-codesign` only validates compilation. A real
+iPhone, TestFlight upload, or App Store release needs a matching Apple bundle
+ID, signing team, certificates, provisioning, and an App Store Connect record.
+Use a signed archive on macOS for distribution.
+
+### Cloud backup returns 404
+
+Confirm the API base URL points to the deployed backend, the backend exposes
+the `/api/v1` routes, and the client is not adding `/api/v1` twice. A root
+`/health` response only proves service reachability; it does not authenticate
+backup or synchronization requests.
+
 ### Gradle Hangs
 
 If Gradle hangs downloading artifacts:

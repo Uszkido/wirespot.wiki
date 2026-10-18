@@ -10,8 +10,8 @@
 | **Routing** | GoRouter |
 | **Database** | Drift (SQLite) |
 | **Secure Storage** | Flutter Secure Storage |
-| **Native Integration** | Android Platform Channels |
-| **VPN Backend** | Official WireGuard Android Tunnel Library (`com.wireguard.android:tunnel`) |
+| **Native Integration** | Android, Windows, Linux, and iOS platform integrations where supported |
+| **VPN Backend** | Official WireGuard Android Tunnel Library (`com.wireguard.android:tunnel`); desktop/iOS implementations require target-specific validation |
 | **Bluetooth** | Android Bluetooth SPP (RFCOMM) via Platform Channel |
 
 ---
@@ -83,11 +83,11 @@ Router records store vendor and capability metadata:
 | Vendor | Status |
 |--------|--------|
 | `mikrotik` | ✅ Full live connector (RouterOS API) |
-| `ruijie` | ⚡ Cloud connection test only |
-| `openWrt` | 📋 Planned connector |
-| `tpLinkOmada` | 📋 Planned connector |
-| `ubiquitiUniFi` | 📋 Planned connector |
-| `generic` | 📋 Planned connector |
+| `ruijie` | ⚡ Authenticated cloud connection/discovery foundation; mutation requires vendor testing |
+| `openWrt` | ⚡ HTTP/ubus discovery foundation; mutation requires field testing |
+| `tpLinkOmada` | ⚡ Controller API foundation; mutation requires controller testing |
+| `ubiquitiUniFi` | ⚡ Controller API foundation; mutation requires controller testing |
+| `generic` | ⚡ HTTP/REST/SNMP foundation; capabilities are device-specific |
 
 ### Platform Channels
 
@@ -98,6 +98,14 @@ Android-native features are bridged through Flutter platform channels:
 | **WireGuard** | VPN connect, disconnect, status, logs, statistics |
 | **Bluetooth** | Paired printer listing, ESC/POS receipt printing |
 | **Play Store** | Subscription management (planned) |
+
+## Supported target boundaries
+
+The shared domain and cloud layers are designed to run on all Flutter targets.
+Platform services remain capability-based: a feature must report whether it is
+available on the current OS instead of assuming Android behavior. In
+particular, iOS distribution requires Apple signing, Linux secure storage uses
+libsecret, and Windows uses native printer/VPN integrations.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Secure multi-brand hotspot operations built by [Vexel Innovations](https://vexel-innovations.vercel.app/) in collaboration with TechNova Technologies.**
 
-WireSpot is a modern Flutter Android/iOS application for hotspot operators, technicians, and small ISPs who manage business Wi-Fi and voucher networks. It brings router management, hotspot users, voucher generation, thermal printing, reporting, WireGuard remote access, backup, and licensing into one mobile app.
+WireSpot is a Flutter application for Android, iOS, Windows, and Linux. It is designed for hotspot operators, technicians, and small ISPs who manage business Wi-Fi and voucher networks. It brings router management, hotspot users, voucher generation, thermal printing, reporting, WireGuard remote access, cloud synchronization, backup, and licensing into one application.
 
 ---
 
@@ -20,6 +20,8 @@ WireSpot is a modern Flutter Android/iOS application for hotspot operators, tech
 | 🛡️ **Security** | PIN + biometric login, encrypted storage, device-bound licensing |
 | 🌍 **Multi-language** | English, French, and Hausa labels |
 | 📡 **Fleet Management** | Multiple routers, groups, concurrent testing, persistent active-router |
+| ☁️ **Cloud Sync** | Authenticated backup, telemetry, router/voucher synchronization, and mobile-to-web access |
+| 🖥️ **Desktop Companions** | Windows and Linux builds; a Windows companion can pair to an activated mobile device |
 
 ---
 
@@ -28,6 +30,7 @@ WireSpot is a modern Flutter Android/iOS application for hotspot operators, tech
 ### Getting Started
 - [[Getting Started]] — Requirements, installation, and first launch
 - [[Architecture Overview]] — Tech stack, code structure, and design patterns
+- [[Platform Builds and Distribution]] — Android, iOS, Windows, Linux, CI artifacts, and release requirements
 
 ### Core Features
 - [[User Manual]] — Complete end-to-end operator guide
@@ -44,6 +47,10 @@ WireSpot is a modern Flutter Android/iOS application for hotspot operators, tech
 - [[Licensing]] — Trial, device licenses, and subscription plans
 - [[Professional Co-branding]] — Operator business identity
 - [[Ruijie Cloud Setup]] — Ruijie/Reyee cloud connection guide
+- [[Cloud Sync and Companion Devices]] — API URL, organization, access sessions, pairing, and sync behavior
+
+### Operations & Security
+- [[Security and Production Operations]] — credential handling, RBAC, backups, monitoring, and deployment checklist
 
 ### Reference
 - [[Troubleshooting]] — Diagnostics for routers, VPN, printers, and builds

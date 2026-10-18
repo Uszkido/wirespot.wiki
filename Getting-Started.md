@@ -14,8 +14,13 @@
 - MikroTik RouterOS router with API enabled for full live hotspot operations
 - Ruijie/Reyee, OpenWrt, TP-Link Omada, UniFi, or generic router for planned connector discovery
 
-### Future iOS
-- macOS, Xcode, CocoaPods, and Apple Developer account (see [[FAQ]])
+### iOS development
+- macOS with Xcode and CocoaPods for local iOS builds
+- Apple Developer account for device installation, TestFlight, or App Store distribution
+
+### Desktop development
+- Ubuntu/Debian Linux with `clang`, `cmake`, `ninja-build`, `pkg-config`, `libgtk-3-dev`, `liblzma-dev`, and `libsecret-1-dev`
+- Windows 10/11 with Visual Studio Desktop C++ workload for Windows builds
 
 ---
 
@@ -61,7 +66,7 @@ build\app\outputs\flutter-apk\app-debug.apk
 Current packaged debug APK:
 
 ```
-outputs\WireSpot-0.1.26+27-brand-collaboration-debug.apk
+outputs\WireSpot-0.1.27+31-brand-collaboration-debug.apk
 ```
 
 ---
@@ -81,6 +86,14 @@ outputs\WireSpot-0.1.26+27-brand-collaboration-debug.apk
 3. **Enable biometric login** if your device supports it.
 4. **Add a router** from the Dashboard → Routers.
 5. **Review Settings** for language, currency, license, VPN, and printer.
+
+## Cloud and first-time setup
+
+After local PIN setup, use the in-app onboarding guide. Create or sign in to a
+cloud account when synchronization is needed. The app obtains the API base URL,
+organization ID, and authenticated access session from the configured backend;
+users should not invent bearer tokens or place secrets in source code. See
+[[Cloud Sync and Companion Devices]] for the mobile/web pairing flow.
 
 ---
 

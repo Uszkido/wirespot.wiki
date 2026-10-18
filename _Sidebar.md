@@ -5,6 +5,7 @@
 **Getting Started**
 - [[Getting Started]]
 - [[Architecture Overview]]
+- [[Platform Builds and Distribution]]
 
 **Core Features**
 - [[User Manual]]
@@ -21,6 +22,10 @@
 - [[Licensing]]
 - [[Professional Co-branding]]
 - [[Ruijie Cloud Setup]]
+- [[Cloud Sync and Companion Devices]]
+
+**Operations & Security**
+- [[Security and Production Operations]]
 
 **Reference**
 - [[Troubleshooting]]
